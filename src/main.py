@@ -106,4 +106,3 @@ class ConversorApp(App):
 
 if __name__ == '__main__':
     ConversorApp().run()
-    
